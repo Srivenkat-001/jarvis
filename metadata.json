@@ -1,0 +1,6 @@
+{
+  "name": "Skydive",
+  "description": "Real-time AI desktop agent with voice control, live cross-app actions, on-screen visual annotations, and instant human-in-the-loop override.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
